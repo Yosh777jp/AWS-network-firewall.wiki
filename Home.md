@@ -10,3 +10,5 @@ RDSの利用者がセキュリティを高める6つのポイント
 * アクセスユーザの制限
 * AWS Secrets Managerでの管理
 * RDSの設定が終わったあとはAWS Security Hubで評価
+
+
